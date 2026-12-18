@@ -31,6 +31,16 @@
 
 ## 💼 Projetos em Destaque
 
+### 🏋️ GymFlow
+Progressive Web App (PWA) para gerenciar fichas de treino de musculação: catálogo de exercícios, modo de execução em tempo real e histórico de sessões. Funciona 100% offline, sem cadastro e sem anúncios.
+
+**Tecnologias:** HTML • CSS • JavaScript (Vanilla) • PWA
+
+🔗 **Demo ao vivo:** https://nanzim2.github.io/gymflow/
+🔗 **Repositório:** https://github.com/nanzim2/GymFlow
+
+---
+
 ### 🍕 DonnaPizza Landing Page
 Landing Page moderna para uma pizzaria fictícia, desenvolvida com foco em responsividade e experiência do usuário.
 
