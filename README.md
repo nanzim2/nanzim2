@@ -42,7 +42,7 @@ Progressive Web App (PWA) para gerenciar fichas de treino de musculação: catá
 ---
 
 ### 🍕 DonnaPizza Landing Page
-Landing Page moderna para uma pizzaria fictícia, desenvolvida com foco em responsividade e experiência do usuário.
+Landing Page moderna para uma pizzaria real de Salvador (BA), desenvolvida com foco em responsividade e experiência do usuário.
 
 **Tecnologias:** HTML • CSS • JavaScript
 
